@@ -64,12 +64,19 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
-    <!-- Social -->
+    <!-- Social, with the visitor map beside it when shown -->
+    {% if page.visitor_map %}
+      <div class="social-with-map">
+    {% endif %}
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">{% include social.liquid %}</div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+    {% if page.visitor_map %}
+      {% include visitor_map.liquid %}
       </div>
     {% endif %}
 

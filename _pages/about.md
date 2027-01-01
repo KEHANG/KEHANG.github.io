@@ -13,9 +13,10 @@ profile:
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
+visitor_map: true # includes the visitor map beside the social icons
 ---
 
-Hi there, I am a Senior Research Engineer at [Google DeepMind](https://research.google/people/KehangHan/), with a current focus on generative modeling and discrete diffusion (see our latest work [MD4](https://arxiv.org/abs/2406.04329) and [AR2Diff](https://arxiv.org/abs/2401.17181)).
+Hi there, I am a Senior Research Engineer at [Google DeepMind](https://research.google/people/kehanghan/), with a current focus on generative modeling and discrete diffusion (see our latest work [MD4](https://arxiv.org/abs/2406.04329) and [AR2Diff](https://arxiv.org/abs/2401.17181)).
 
 Previously, I completed [my PhD](https://dspace.mit.edu/handle/1721.1/121892) on complex systems, chemistry and ML at MIT. Then I spent one year in [Google Brain](https://en.wikipedia.org/wiki/Google_Brain) as an AI resident (2020-21), working with [Science team](https://research.google/teams/applied-science/) and [Reliable Deep Learning team](https://research.google/blog/towards-reliability-in-deep-learning-systems/).
 

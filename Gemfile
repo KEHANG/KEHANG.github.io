@@ -26,4 +26,6 @@ group :other_plugins do
     gem 'css_parser'
     gem 'feedjira'
     gem 'httparty'
+    gem 'logger'   # used by jekyll; not bundled with Ruby from 4.0
+    gem 'observer' # used by jekyll-scholar; not bundled with Ruby from 3.4
 end

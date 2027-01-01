@@ -1,4 +1,5 @@
-FROM ruby:latest
+# Keep in sync with ruby-version in .github/workflows/deploy.yml
+FROM ruby:3.4
 ENV DEBIAN_FRONTEND noninteractive
 
 Label MAINTAINER Amir Pourmand
@@ -29,8 +30,8 @@ ADD Gemfile /srv/jekyll
 
 WORKDIR /srv/jekyll
 
-# install jekyll and dependencies
-RUN gem install jekyll bundler
+# install the bundler version from Gemfile.lock, then the locked dependencies
+RUN gem install bundler -v 2.5.7
 
 RUN bundle install --no-cache
 # && rm -rf /var/lib/gems/3.1.0/cache
