@@ -9,3 +9,7 @@ assets/plotly/demo.html
 lighthouse_results/**
 _posts/2015-10-20-math.md
 _sass/font-awesome/*.scss
+
+# Prettier rewrites the LaTeX math and MATLAB code in these posts, which breaks them
+_posts/2016-02-22-fmincon-tutorial.markdown
+_posts/2019-05-14-named-entity-recognition.markdown
