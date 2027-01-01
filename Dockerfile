@@ -1,5 +1,5 @@
 # Keep in sync with ruby-version in .github/workflows/deploy.yml
-FROM ruby:3.2.2
+FROM ruby:3.4
 ENV DEBIAN_FRONTEND noninteractive
 
 Label MAINTAINER Amir Pourmand
