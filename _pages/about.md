@@ -13,6 +13,7 @@ profile:
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
+visitor_map: true # includes the visitor map beside the social icons
 ---
 
 Hi there, I am a Senior Research Engineer at [Google DeepMind](https://research.google/people/KehangHan/), with a current focus on generative modeling and discrete diffusion (see our latest work [MD4](https://arxiv.org/abs/2406.04329) and [AR2Diff](https://arxiv.org/abs/2401.17181)).

@@ -50,6 +50,11 @@
     <!-- Footer -->
     {% include footer.liquid %}
 
+    <!-- Visitor counter: live site only; pages that show the visitor map are counted by the map itself -->
+    {% if jekyll.environment == 'production' and page.visitor_map != true %}
+      {% include visitor_map.liquid count_only=true %}
+    {% endif %}
+
     <!-- JavaScripts -->
     {% include scripts/jquery.liquid %}
     {% include scripts/bootstrap.liquid %}

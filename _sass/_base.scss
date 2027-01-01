@@ -1294,3 +1294,53 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// Visitor map
+
+.visitor-map {
+  text-align: center;
+
+  img {
+    max-width: 100%;
+    height: auto;
+    // Crop the non-functional zoom buttons drawn into the image's bottom-left corner
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 5% 100%, 5% 83%, 0 83%);
+  }
+}
+
+// Social icons on the left, map on the right; stacked and centered on phones
+.social-with-map {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2rem;
+
+  .visitor-map {
+    flex: 0 1 400px;
+  }
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    justify-content: center;
+
+    .visitor-map {
+      flex: none;
+      max-width: 400px;
+    }
+  }
+}
+
+// The map image has a white background: invert it to match the dark theme
+html[data-theme="dark"] .visitor-map img {
+  filter: invert(0.89) hue-rotate(180deg);
+}
+
+.visitor-map-counter {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}

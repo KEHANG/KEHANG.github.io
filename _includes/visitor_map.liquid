@@ -1,0 +1,19 @@
+{% comment %}
+  MapMyVisitors image widget. Loading the image is what counts a visit, so don't lazy-load it.
+  Pass count_only=true to count the visit without showing the map.
+{% endcomment %}
+{% assign visitor_map_url = 'https://mapmyvisitors.com/map.png?d=wVVbRZEDvqYbrIoHKuvhRi10iZWbepEGl5U_v33HUtw' %}
+{% if include.count_only %}
+  <img class="visitor-map-counter" src="{{ visitor_map_url }}&amp;cl=ffffff" alt="" width="1" height="1">
+{% else %}
+  <div class="visitor-map">
+    <a href="https://mapmyvisitors.com/web/1cac3" title="Visitor map">
+      <img
+        src="{{ visitor_map_url }}&amp;cl=c9c9c9&amp;co=ffffff&amp;w=800&amp;t=n"
+        alt="World map of visitors to this site"
+        width="800"
+        height="392"
+      >
+    </a>
+  </div>
+{% endif %}
