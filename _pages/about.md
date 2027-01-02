@@ -21,4 +21,4 @@ Previously, I completed [my PhD](https://dspace.mit.edu/handle/1721.1/121892) on
 
 I'm broadly interested in [probabilistic ML](https://probml.github.io/pml-book/book1.html), language / music modeling, [HPC](https://en.wikipedia.org/wiki/High-performance_computing) and on-device inference. Past projects: [Magenta RealTime](https://github.com/magenta/magenta-realtime), [Gemini](https://arxiv.org/abs/2312.11805), [RT-2](https://arxiv.org/abs/2307.15818), [T5X](https://github.com/google-research/t5x) and [RMG](https://rmg.mit.edu/).
 
-If you'd like to connect, feel free to email me.
+If you'd like to connect, feel free to [email me](mailto:{{ site.email | encode_email }}).
