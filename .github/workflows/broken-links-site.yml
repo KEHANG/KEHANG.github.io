@@ -45,8 +45,8 @@ jobs:
           npm install -g purgecss
           purgecss -c purgecss.config.js
       - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: true
-          # only check local links
-          args: --offline --remap '_site(/?.*)/assets/(.*) _site/assets/$2' --verbose --no-progress '_site/**/*.html'
+          # only check local links; --root-dir resolves links that start with "/"
+          args: --offline --root-dir '${{ github.workspace }}/_site' --index-files index.html --verbose --no-progress '_site/**/*.html'
